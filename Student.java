@@ -29,4 +29,18 @@ public class Student {
         // Total divided by count; (double) avoids integer division
         return (double) sum / marks.length;
     }
+
+    // Converts the average into a letter grade
+    public String grade() {
+        // Get the average once and reuse it
+        double avg = average();
+        // A cut-off line; Task 3 changes this exact line
+        if (avg >= 80) return "A";
+        // B for 70 and above
+        if (avg >= 70) return "B";
+        // C for 60 and above
+        if (avg >= 60) return "C";
+        // Anything lower is F
+        return "F";
+    }
 }
