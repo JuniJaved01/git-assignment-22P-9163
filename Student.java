@@ -35,7 +35,9 @@ public class Student {
         // Get the average once and reuse it
         double avg = average();
         // A cut-off line; Task 3 changes this exact line
+
         if (avg >= 90) return "A";
+
         // B for 70 and above
         if (avg >= 70) return "B";
         // C for 60 and above
